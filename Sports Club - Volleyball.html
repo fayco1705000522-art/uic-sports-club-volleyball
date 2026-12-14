@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UIC Volleyball Sports Club | Grades 7–10</title>
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #FFF0F5;
+      color: #333333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #D81B60;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 25px 15px;
+      border-bottom: 4px solid #AD1457;
+    }
+
+    header h1 {
+      margin: 0 0 6px 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 15px;
+      color: #FCE4EC;
+    }
+
+    nav {
+      background-color: #F8BBD0;
+      text-align: center;
+      padding: 10px;
+      border-bottom: 1px solid #F48FB1;
+    }
+
+    nav a {
+      color: #880E4F;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 14px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 25px auto;
+      background-color: #FFFFFF;
+      padding: 25px 30px;
+      border: 1px solid #F48FB1;
+      border-radius: 6px;
+    }
+
+    h2 {
+      color: #C2185B;
+      border-bottom: 2px solid #F8BBD0;
+      padding-bottom: 6px;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      font-size: 20px;
+    }
+
+    h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .intro-box {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .intro-text {
+      flex: 1 1 480px;
+    }
+
+    .volleyball-icon {
+      flex: 0 0 auto;
+      margin: 0 auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #F48FB1;
+      padding: 10px 12px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      background-color: #FCE4EC;
+      color: #880E4F;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    .announcement {
+      background-color: #FFF8FA;
+      border-left: 4px solid #D81B60;
+      padding: 12px 15px;
+      margin-bottom: 12px;
+    }
+
+    .announcement strong {
+      color: #AD1457;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .announcement small {
+      color: #777777;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px;
+      background-color: #FCE4EC;
+      color: #880E4F;
+      font-size: 13px;
+      border-top: 1px solid #F48FB1;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>UIC Volleyball Sports Club</h1>
+    <p>Junior High School Division (Grades 7 to 10 • Boys &amp; Girls)</p>
+  </header>
+
+  <!-- Simple Navigation -->
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#schedule">Activities &amp; Schedule</a>
+    <a href="#membership">Membership</a>
+    <a href="#announcements">Announcements</a>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container">
+
+    <!-- 1. Club Name and Introduction -->
+    <h2 id="about">About the Club</h2>
+    <div class="intro-box">
+      <div class="intro-text">
+        <p>
+          Welcome to the <strong>UIC Volleyball Sports Club</strong>! We are the official junior high school
+          volleyball organization open to all <strong>Grade 7, 8, 9, and 10 Boys and Girls</strong>.
+        </p>
+        <p>
+          Our goal is to help students learn proper volleyball fundamentals, stay active, and build
+          teamwork and sportsmanship during our weekly Friday sessions.
+        </p>
+      </div>
+
+      <!-- 5. Visual Element: Simple SVG Volleyball -->
+      <div class="volleyball-icon">
+        <svg width="110" height="110" viewBox="0 0 120 120" aria-label="Volleyball Icon">
+          <circle cx="60" cy="60" r="52" fill="#FCE4EC" stroke="#D81B60" stroke-width="4" />
+          <path d="M 14 48 Q 60 66 106 48" fill="none" stroke="#D81B60" stroke-width="3" />
+          <path d="M 60 8 Q 44 60 60 112" fill="none" stroke="#D81B60" stroke-width="3" />
+          <path d="M 24 94 Q 64 68 98 94" fill="none" stroke="#EC407A" stroke-width="2.5" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- 2. Club Activities & Schedule -->
+    <h2 id="schedule">Club Activities &amp; Weekly Schedule</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Time</th>
+          <th>Activity</th>
+          <th>Location</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Friday</td>
+          <td>2:45 PM – 3:45 PM</td>
+          <td>Weekly Club Meeting, Basic Drills &amp; Practice Games (Boys &amp; Girls)</td>
+          <td>UIC Covered Court</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 3. Membership Information -->
+    <h2 id="membership">Membership Information</h2>
+    <ul>
+      <li><strong>Who Can Join:</strong> All UIC Junior High School students in Grades 7 to 10 (Boys &amp; Girls).</li>
+      <li><strong>Skill Level:</strong> Open to beginners and experienced players alike.</li>
+      <li><strong>What to Wear:</strong> UIC PE uniform or proper volleyball/sports attire, rubber shoes, and a water bottle.</li>
+      <li><strong>Membership Fee:</strong> Free (no membership fee required).</li>
+      <li><strong>How to Sign Up:</strong> Visit the Sports Office or approach any club officer at the UIC Covered Court every Friday at 2:45 PM to submit your Full Name, Grade Level (7–10), Division (Boys/Girls), and Section.</li>
+    </ul>
+
+    <!-- 4. Announcements -->
+    <h2 id="announcements">Club Announcements</h2>
+
+    <div class="announcement">
+      <strong>First Friday Club Meeting &amp; Orientation</strong>
+      <small>Posted for Grades 7–10 Boys &amp; Girls</small>
+      Our weekly club meeting and first practice session will be held this Friday from 2:45 PM to 3:45 PM at the UIC Covered Court. Please come in your PE uniform or proper sports attire.
+    </div>
+
+    <div class="announcement">
+      <strong>Intramurals Preparation</strong>
+      <small>Upcoming School Event</small>
+      All registered Boys and Girls division members are encouraged to attend our regular Friday sessions (2:45 PM – 3:45 PM) as we prepare teams for the upcoming Junior High Intramurals.
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    UIC Volleyball Sports Club • Grades 7–10 Boys &amp; Girls • Sports Office
+  </footer>
+
+</body>
+</html>
